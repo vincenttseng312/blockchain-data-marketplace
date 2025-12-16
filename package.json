@@ -1,0 +1,11 @@
+{
+  "name": "hardhat-project",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.3"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.4.1",
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
